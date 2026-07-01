@@ -1,0 +1,2 @@
+D:\ucheba\mobilki2\MemoryGame\app\src\main\java\com\example\memorygame\GameViewModel.kt
+D:\ucheba\mobilki2\MemoryGame\app\src\main\java\com\example\memorygame\MainActivity.kt
